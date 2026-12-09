@@ -12,32 +12,24 @@
     :root {
       --bg: #FAFAF9;
       --surface: #FFFFFF;
-      --surface-muted: #F2F2F0;
       --border: #E6E5E2;
       --text: #111111;
       --text-muted: #55544F;
       --accent: #2F5BD3;
       --accent-soft: #EEF2FC;
       --accent-text: #23459F;
-      --pending-bg: #FEF4E6;
-      --pending-border: #ECC58B;
-      --pending-text: #7A3E00;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0B0B0C;
         --surface: #161618;
-        --surface-muted: #232326;
         --border: #2C2C30;
         --text: #F4F4F2;
         --text-muted: #A7A6A1;
         --accent: #8AA8F5;
         --accent-soft: #18203A;
         --accent-text: #C3D3FA;
-        --pending-bg: #2A1F0E;
-        --pending-border: #6E4B19;
-        --pending-text: #F7BE60;
       }
     }
 
@@ -188,25 +180,6 @@
       border-radius: 0.2rem;
     }
 
-    .pending {
-      display: inline;
-      padding: 0.1rem 0.45rem;
-      background: var(--pending-bg);
-      color: var(--pending-text);
-      border: 1px solid var(--pending-border);
-      border-radius: 0.35rem;
-      font-size: 0.9375em;
-      font-weight: 500;
-    }
-
-    .summary-box {
-      background: var(--surface-muted);
-      border-radius: 0.5rem;
-      padding: 0.875rem 1rem;
-      margin-top: 0.75rem;
-      font-size: 0.9375rem;
-    }
-
     footer {
       margin-top: 2rem;
       padding-top: 1.25rem;
@@ -252,7 +225,7 @@
         <li><a href="#terceros">Terceros que reciben datos</a></li>
         <li><a href="#limitar">Limitar uso y revocar consentimiento</a></li>
         <li><a href="#arco">Derechos ARCO</a></li>
-        <li><a href="#conservacion">Conservación, eliminación y seguridad</a></li>
+        <li><a href="#eliminacion">Eliminación de cuenta y datos</a></li>
         <li><a href="#ia">Inteligencia artificial</a></li>
         <li><a href="#cambios">Cambios a este aviso</a></li>
       </ol>
@@ -271,26 +244,22 @@
           <li>Correo electrónico, nombre de la cuenta y contraseña (para iniciar sesión).</li>
           <li>Preguntas, conversaciones y la información fiscal, financiera o patrimonial que escribas o que exista en tu cuenta de Gemelo Fiscal.</li>
           <li>Si usas la función de voz: el audio de tu micrófono y el contexto reciente del chat.</li>
-          <li>Otros datos registrados por el servidor (por ejemplo, IP, dispositivo, bitácoras, RFC o CFDI): <span class="pending">Pendiente de definir</span>.</li>
         </ul>
-        <p>No solicitamos datos personales sensibles. Evita incluirlos en tus preguntas. <span class="pending">Pendiente de confirmar</span></p>
+        <p>No solicitamos datos personales sensibles. Evita incluirlos en tus preguntas.</p>
       </section>
 
       <section id="finalidades" aria-labelledby="h-finalidades">
         <h2 id="h-finalidades">3. Finalidades</h2>
-        <p><strong>Finalidades necesarias:</strong> autenticarte, responder tus consultas, mostrar la información de tu cuenta, guardar tu historial y proteger el servicio.</p>
-        <p><strong>Finalidades que requieren tu consentimiento:</strong> <span class="pending">Pendiente de definir</span>.</p>
-        <p><strong>Datos financieros o patrimoniales:</strong> al tratar este tipo de datos se requiere tu consentimiento expreso. <span class="pending">Pendiente de habilitar en la aplicación</span></p>
+        <p>Tratamos tus datos para autenticarte, responder tus consultas, mostrar la información de tu cuenta, guardar tu historial y proteger el servicio.</p>
+        <p>Para el tratamiento de datos financieros o patrimoniales solicitamos tu consentimiento expreso.</p>
       </section>
 
       <section id="terceros" aria-labelledby="h-terceros">
         <h2 id="h-terceros">4. Terceros que reciben datos</h2>
         <ul>
           <li><strong>OpenAI</strong> (fuera de México): al usar la función de voz recibe tu audio, hasta cuatro mensajes recientes y extractos de las respuestas fiscales, previo consentimiento en la aplicación.</li>
-          <li><strong>Proveedor de IA del chat escrito (ContaBot):</strong> <span class="pending">Pendiente de definir proveedor y país</span>.</li>
-          <li><strong>Hospedaje y otros proveedores:</strong> <span class="pending">Pendiente de definir proveedores y país</span>.</li>
+          <li><strong>Proveedores tecnológicos:</strong> compartimos los datos necesarios con proveedores de inteligencia artificial y de hospedaje que ayudan a operar y prestar el servicio.</li>
         </ul>
-        <p><strong>Rol de cada tercero (encargado o transferencia) y mecanismo de aceptación:</strong> <span class="pending">Pendiente de definir</span>.</p>
       </section>
 
       <section id="limitar" aria-labelledby="h-limitar">
@@ -308,29 +277,22 @@
           <li>Un documento que acredite tu identidad.</li>
           <li>Los datos personales y el derecho que deseas ejercer.</li>
         </ul>
-        <p><strong>Plazo máximo de respuesta:</strong> <span class="pending">Pendiente de definir</span>.</p>
         <p>La autoridad competente en materia de protección de datos personales es la Secretaría Anticorrupción y Buen Gobierno.</p>
       </section>
 
-      <section id="conservacion" aria-labelledby="h-conservacion">
-        <h2 id="h-conservacion">7. Conservación, eliminación de cuenta y seguridad</h2>
-        <p><strong>Plazo de conservación:</strong> <span class="pending">Pendiente de definir</span>.</p>
-        <p><strong>Eliminación de cuenta y datos:</strong> puedes solicitarla escribiendo a <a href="mailto:app@cistem.com.mx">app@cistem.com.mx</a>.</p>
-        <p><strong>Medidas de seguridad:</strong> <span class="pending">Pendiente de definir</span>.</p>
+      <section id="eliminacion" aria-labelledby="h-eliminacion">
+        <h2 id="h-eliminacion">7. Eliminación de cuenta y datos</h2>
+        <p>Puedes solicitar la eliminación de tu cuenta y de tus datos personales escribiendo a <a href="mailto:app@cistem.com.mx">app@cistem.com.mx</a>.</p>
       </section>
 
       <section id="ia" aria-labelledby="h-ia">
         <h2 id="h-ia">8. Inteligencia artificial</h2>
         <p>Las respuestas en Gemelo Fiscal se generan con inteligencia artificial y pueden contener errores. Son información general y no constituyen asesoría fiscal, legal ni contable.</p>
-        <div class="summary-box">
-          <strong>Aclaración de independencia gubernamental (SAT):</strong> <span class="pending">Pendiente de confirmar</span>.
-        </div>
       </section>
 
       <section id="cambios" aria-labelledby="h-cambios">
         <h2 id="h-cambios">9. Cambios a este aviso</h2>
         <p>Publicaremos cualquier actualización en esta misma página y modificaremos la fecha de última actualización.</p>
-        <p><strong>Otros medios de notificación:</strong> <span class="pending">Pendiente de definir</span>.</p>
       </section>
     </main>
 
