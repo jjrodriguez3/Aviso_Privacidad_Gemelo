@@ -13,7 +13,6 @@
 | 4. Terceros | Definir para cada tercero si es encargado o transferencia (y agregar casilla de aceptación si es transferencia) | Legal |
 | 6. Derechos ARCO | Confirmar el plazo máximo legal de respuesta conforme a la LFPDPPP vigente | Legal |
 | 7. Conservación y seguridad | Plazo de conservación de cuentas, conversaciones y respaldos | Empresa / Legal |
-| 7. Conservación y seguridad | URL web pública para solicitar la eliminación de cuenta y datos | Técnico / Empresa |
 | 7. Conservación y seguridad | Medidas reales de seguridad del servidor y la app (cifrado en tránsito, control de acceso, etc.) | Técnico |
 | 8. Inteligencia artificial | Confirmar leyenda: "Gemelo Fiscal no es el SAT ni está afiliada al gobierno" | Empresa / Legal |
 | 9. Cambios al aviso | Definir si los cambios también se notifican por correo o aviso dentro de la app | Empresa / Legal |
@@ -32,11 +31,13 @@
   - [Apple App Review Guidelines — §5.1.2(i) Data Use and Sharing](https://developer.apple.com/app-store/review/guidelines/#data-use-and-sharing)
   - [Google Play Console Help — User Data](https://support.google.com/googleplay/android-developer/answer/10144311)
 
+## 3. Recomendación (no obligatoria sin creación de cuenta en la app)
+
 ### Eliminación de cuenta y datos
-- **Brecha actual:** Solo se ofrece un correo electrónico (`app@cistem.com.mx`); no existe flujo dentro de la app ni URL web dedicada para solicitar la eliminación.
-- **Qué exigen:**
-  - **Apple (§5.1.1(v)):** Toda app que permita crear cuenta debe permitir iniciar la eliminación de la cuenta y sus datos *dentro de la app* (un correo de soporte no cumple).
-  - **Google Play:** Exige ambos mecanismos: opción *dentro de la app* y una *URL web dedicada* (registrada en *Data safety*) para solicitar la eliminación sin reinstalar la app, además de detallar en el aviso qué datos se conservan y por cuánto tiempo.
+- **Estado actual:** La app solo permite iniciar sesión con cuentas creadas fuera de ella; no incluye registro ni flujo de creación de cuenta. En `index.html` se conserva la solicitud de eliminación por correo (`app@cistem.com.mx`) para atender cancelaciones (derechos ARCO).
+- **Por qué no es requisito obligatorio hoy:**
+  - **Google Play:** La obligación de ofrecer eliminación dentro de la app y una URL web dedicada aplica únicamente a apps que permiten crear una cuenta desde la app (o dirigen a un flujo de creación de cuenta). En el formulario *Data safety* debe declararse que la app no permite crear cuentas; si en el futuro se agrega registro, pasará a ser obligatorio.
+  - **Apple (§5.1.1(v)):** El requisito aplica a apps que soportan creación de cuentas; al no ofrecer creación de cuenta en la app, no es obligatorio bajo esta regla (aunque se recomienda ofrecerlo si en algún momento se habilita registro).
 - **Fuentes oficiales:**
   - [Google Play Console Help — Understanding Google Play’s app account deletion requirements](https://support.google.com/googleplay/android-developer/answer/13327111)
   - [Apple App Review Guidelines — §5.1.1(v) Data Collection and Storage](https://developer.apple.com/app-store/review/guidelines/#data-collection-and-storage)
